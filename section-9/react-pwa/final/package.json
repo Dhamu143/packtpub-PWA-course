@@ -45,8 +45,8 @@
     "whatwg-fetch": "2.0.3"
   },
   "scripts": {
-    "start": "node scripts/start.js",
-    "build": "node scripts/build.js",
+    "start": "node init && node scripts/start.js",
+    "build": "node init && node scripts/build.js",
     "sw-http": "http-server build -p 9099",
     "test": "node scripts/test.js --env=jsdom"
   },

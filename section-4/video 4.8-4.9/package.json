@@ -4,8 +4,8 @@
   "description": "Packtpub PWA Course Project",
   "main": "index.js",
   "scripts": {
-    "start": "http-server -c-1",
-    "start:ssl": "http-server -c-1 -S -C cert.pem -K key.pem",
+    "start": "node init && http-server -c-1",
+    "start:ssl": "node init && http-server -c-1 -S -C cert.pem -K key.pem",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {

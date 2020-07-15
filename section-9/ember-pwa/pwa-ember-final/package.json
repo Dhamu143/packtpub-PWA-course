@@ -11,10 +11,10 @@
   },
   "repository": "",
   "scripts": {
-    "build": "ember build",
-    "build:prod": "ember build --environment=production",
+    "build": "node init && ember build",
+    "build:prod": "node init && ember build --environment=production",
     "lint:js": "eslint ./*.js app config lib server tests",
-    "start": "ember serve",
+    "start": "node init && ember serve",
     "test": "ember test",
     "sw-serve": "http-server dist -p 9094"
   },
